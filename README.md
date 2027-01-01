@@ -2,6 +2,9 @@
 
 A server-side Minecraft Fabric economy mod that adds a virtual currency system, player transactions, and an integrated economy database.
 
+THIS MOD IS MEANT TO WORK WITH THE FOLLOWING VERSIONS:
+  - 26.3
+
 ## Overview
 
 Bucks Mod introduces an in-game economy where players can earn, manage, and transfer virtual currency.
