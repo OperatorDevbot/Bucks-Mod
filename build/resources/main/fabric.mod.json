@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bucksmod",
+  "name": "Bucks Mod",
+  "version": "1.0.0",
+  "description": "Adds a virtual currency to the server.",
+  "authors": ["YourName"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.example.bucksmod.BucksMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": ">=0.170.0+26.3"
+  },
+  "suggests": {}
+}
