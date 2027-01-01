@@ -131,7 +131,3 @@ build/libs/
 ## License
 
 See the repository's license file for licensing and distribution terms.
-
----
-
-**Bucks Mod** — A self-contained economy system for Minecraft Fabric servers.
