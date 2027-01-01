@@ -30,7 +30,12 @@ public class BucksMod implements ModInitializer {
         ModItems.initialize();
 
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
-            ECONOMY.registerPlayer(handler.getPlayer().getUUID());
+            var player = handler.getPlayer();
+
+            ECONOMY.registerPlayer(
+                    player.getUUID(),
+                    player.getName().getString()
+            );
         });
 
         ServerLifecycleEvents.SERVER_STARTING.register(this::onServerStarting);

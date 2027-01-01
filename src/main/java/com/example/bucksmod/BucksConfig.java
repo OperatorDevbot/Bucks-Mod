@@ -30,7 +30,7 @@ public final class BucksConfig {
 
     // Storage settings
     public boolean databaseEnabled = false;
-    public String databaseHost = "10.0.0.23";
+    public String databaseHost = "127.0.0.1";
     public int databasePort = 3306;
     public String databaseName = "bucks";
     public String databaseUsername = "bucks_app";
@@ -76,7 +76,7 @@ public final class BucksConfig {
                         getBoolean(json, "databaseEnabled", false);
 
                 config.databaseHost =
-                        getString(json, "databaseHost", "10.0.0.23");
+                        getString(json, "databaseHost", "127.0.0.1");
 
                 config.databasePort =
                         getInt(json, "databasePort", 3306);
